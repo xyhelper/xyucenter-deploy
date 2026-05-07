@@ -1,17 +1,17 @@
 /*
  Navicat Premium Dump SQL
 
- Source Server         : localhost_3306
+ Source Server         : 107-new
  Source Server Type    : MySQL
- Source Server Version : 80041 (8.0.41)
- Source Host           : localhost:3306
+ Source Server Version : 80408 (8.4.8)
+ Source Host           : localhost:57603
  Source Schema         : cool
 
  Target Server Type    : MySQL
- Target Server Version : 80041 (8.0.41)
+ Target Server Version : 80408 (8.4.8)
  File Encoding         : 65001
 
- Date: 07/11/2025 14:00:49
+ Date: 07/05/2026 09:04:53
 */
 
 SET NAMES utf8mb4;
@@ -31,163 +31,163 @@ CREATE TABLE `base_eps_admin` (
   `tag` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci,
   `dts` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=36406 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=38369 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of base_eps_admin
 -- ----------------------------
 BEGIN;
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36255, 'base', 'POST', '/logout', '/admin/base/comm', 'logout', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36256, 'base', 'GET', '/permmenu', '/admin/base/comm', 'permmenu', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36257, 'base', 'GET', '/person', '/admin/base/comm', 'person', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36258, 'base', 'POST', '/personUpdate', '/admin/base/comm', 'personUpdate', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36259, 'base', 'POST', '/upload', '/admin/base/comm', 'upload', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36260, 'base', 'GET', '/uploadMode', '/admin/base/comm', 'uploadMode', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36261, 'base', 'GET', '/captcha', '/admin/base/open', 'captcha', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36262, 'base', 'GET', '/eps', '/admin/base/open', 'eps', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36263, 'base', 'POST', '/login', '/admin/base/open', 'login', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36264, 'base', 'GET', '/refreshToken', '/admin/base/open', 'refreshToken', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36265, 'base', 'POST', '/add', '/admin/base/sys/department', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36266, 'base', 'POST', '/delete', '/admin/base/sys/department', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36267, 'base', 'GET', '/info', '/admin/base/sys/department', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36268, 'base', 'POST', '/list', '/admin/base/sys/department', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36269, 'base', 'GET', '/order', '/admin/base/sys/department', 'order', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36270, 'base', 'POST', '/page', '/admin/base/sys/department', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36271, 'base', 'POST', '/update', '/admin/base/sys/department', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36272, 'base', 'POST', '/add', '/admin/base/sys/log', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36273, 'base', 'POST', '/clear', '/admin/base/sys/log', 'clear', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36274, 'base', 'POST', '/delete', '/admin/base/sys/log', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36275, 'base', 'GET', '/getKeep', '/admin/base/sys/log', 'getKeep', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36276, 'base', 'GET', '/info', '/admin/base/sys/log', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36277, 'base', 'POST', '/list', '/admin/base/sys/log', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36278, 'base', 'POST', '/page', '/admin/base/sys/log', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36279, 'base', 'POST', '/setKeep', '/admin/base/sys/log', 'setKeep', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36280, 'base', 'POST', '/update', '/admin/base/sys/log', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36281, 'base', 'POST', '/add', '/admin/base/sys/menu', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36282, 'base', 'POST', '/delete', '/admin/base/sys/menu', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36283, 'base', 'GET', '/info', '/admin/base/sys/menu', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36284, 'base', 'POST', '/list', '/admin/base/sys/menu', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36285, 'base', 'POST', '/page', '/admin/base/sys/menu', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36286, 'base', 'POST', '/update', '/admin/base/sys/menu', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36287, 'base', 'POST', '/add', '/admin/base/sys/param', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36288, 'base', 'POST', '/delete', '/admin/base/sys/param', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36289, 'base', 'GET', '/html', '/admin/base/sys/param', 'html', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36290, 'base', 'GET', '/info', '/admin/base/sys/param', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36291, 'base', 'POST', '/list', '/admin/base/sys/param', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36292, 'base', 'POST', '/page', '/admin/base/sys/param', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36293, 'base', 'POST', '/update', '/admin/base/sys/param', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36294, 'base', 'POST', '/add', '/admin/base/sys/role', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36295, 'base', 'POST', '/delete', '/admin/base/sys/role', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36296, 'base', 'GET', '/info', '/admin/base/sys/role', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36297, 'base', 'POST', '/list', '/admin/base/sys/role', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36298, 'base', 'POST', '/page', '/admin/base/sys/role', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36299, 'base', 'POST', '/update', '/admin/base/sys/role', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36300, 'base', 'POST', '/add', '/admin/base/sys/user', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36301, 'base', 'POST', '/delete', '/admin/base/sys/user', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36302, 'base', 'GET', '/info', '/admin/base/sys/user', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36303, 'base', 'POST', '/list', '/admin/base/sys/user', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36304, 'base', 'GET', '/move', '/admin/base/sys/user', 'move', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36305, 'base', 'POST', '/page', '/admin/base/sys/user', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36306, 'base', 'POST', '/update', '/admin/base/sys/user', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36307, 'dict', 'POST', '/add', '/admin/dict/info', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36308, 'dict', 'POST', '/data', '/admin/dict/info', 'data', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36309, 'dict', 'POST', '/delete', '/admin/dict/info', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36310, 'dict', 'GET', '/info', '/admin/dict/info', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36311, 'dict', 'POST', '/list', '/admin/dict/info', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36312, 'dict', 'POST', '/page', '/admin/dict/info', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36313, 'dict', 'POST', '/update', '/admin/dict/info', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36314, 'dict', 'POST', '/add', '/admin/dict/type', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36315, 'dict', 'POST', '/delete', '/admin/dict/type', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36316, 'dict', 'GET', '/info', '/admin/dict/type', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36317, 'dict', 'POST', '/list', '/admin/dict/type', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36318, 'dict', 'POST', '/page', '/admin/dict/type', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36319, 'dict', 'POST', '/update', '/admin/dict/type', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36320, 'merchant', 'POST', '/add', '/admin/merchant/info', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36321, 'merchant', 'POST', '/delete', '/admin/merchant/info', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36322, 'merchant', 'GET', '/info', '/admin/merchant/info', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36323, 'merchant', 'POST', '/list', '/admin/merchant/info', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36324, 'merchant', 'POST', '/page', '/admin/merchant/info', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36325, 'merchant', 'POST', '/update', '/admin/merchant/info', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36326, 'merchant', 'POST', '/add', '/admin/merchant/payment/record', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36327, 'merchant', 'POST', '/delete', '/admin/merchant/payment/record', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36328, 'merchant', 'GET', '/info', '/admin/merchant/payment/record', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36329, 'merchant', 'POST', '/list', '/admin/merchant/payment/record', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36330, 'merchant', 'POST', '/page', '/admin/merchant/payment/record', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36331, 'merchant', 'POST', '/update', '/admin/merchant/payment/record', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36332, 'portal', 'POST', '/add', '/admin/portal/application', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36333, 'portal', 'POST', '/delete', '/admin/portal/application', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36334, 'portal', 'GET', '/info', '/admin/portal/application', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36335, 'portal', 'POST', '/list', '/admin/portal/application', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36336, 'portal', 'POST', '/page', '/admin/portal/application', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36337, 'portal', 'POST', '/update', '/admin/portal/application', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36338, 'portal', 'POST', '/add', '/admin/portal/order', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36339, 'portal', 'POST', '/delete', '/admin/portal/order', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36340, 'portal', 'POST', '/exportBill', '/admin/portal/order', 'exportBill', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36341, 'portal', 'GET', '/info', '/admin/portal/order', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36342, 'portal', 'POST', '/list', '/admin/portal/order', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36343, 'portal', 'POST', '/page', '/admin/portal/order', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36344, 'portal', 'POST', '/update', '/admin/portal/order', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36345, 'portal', 'POST', '/add', '/admin/portal/pay/method', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36346, 'portal', 'POST', '/delete', '/admin/portal/pay/method', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36347, 'portal', 'GET', '/info', '/admin/portal/pay/method', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36348, 'portal', 'POST', '/list', '/admin/portal/pay/method', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36349, 'portal', 'POST', '/page', '/admin/portal/pay/method', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36350, 'portal', 'POST', '/update', '/admin/portal/pay/method', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36351, 'portal', 'POST', '/add', '/admin/portal/product', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36352, 'portal', 'POST', '/delete', '/admin/portal/product', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36353, 'portal', 'GET', '/info', '/admin/portal/product', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36354, 'portal', 'POST', '/list', '/admin/portal/product', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36355, 'portal', 'POST', '/page', '/admin/portal/product', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36356, 'portal', 'POST', '/update', '/admin/portal/product', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36357, 'portal', 'POST', '/add', '/admin/portal/user', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36358, 'portal', 'POST', '/delete', '/admin/portal/user', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36359, 'portal', 'GET', '/info', '/admin/portal/user', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36360, 'portal', 'POST', '/list', '/admin/portal/user', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36361, 'portal', 'POST', '/page', '/admin/portal/user', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36362, 'portal', 'POST', '/update', '/admin/portal/user', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36363, 'portal', 'POST', '/add', '/admin/portal/userService', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36364, 'portal', 'POST', '/delete', '/admin/portal/userService', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36365, 'portal', 'GET', '/info', '/admin/portal/userService', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36366, 'portal', 'POST', '/list', '/admin/portal/userService', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36367, 'portal', 'POST', '/page', '/admin/portal/userService', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36368, 'portal', 'POST', '/update', '/admin/portal/userService', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36369, 'portal', 'POST', '/updateUserServiceStatus', '/admin/portal/userService', 'updateUserServiceStatus', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36370, 'portal', 'POST', '/add', '/admin/portal/voucher', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36371, 'portal', 'POST', '/delete', '/admin/portal/voucher', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36372, 'portal', 'GET', '/getBatchList', '/admin/portal/voucher', 'getBatchList', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36373, 'portal', 'GET', '/getVoucherByBatch', '/admin/portal/voucher', 'getVoucherByBatch', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36374, 'portal', 'GET', '/info', '/admin/portal/voucher', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36375, 'portal', 'POST', '/list', '/admin/portal/voucher', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36376, 'portal', 'POST', '/page', '/admin/portal/voucher', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36377, 'portal', 'POST', '/update', '/admin/portal/voucher', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36378, 'portal', 'POST', '/add', '/admin/portal/wallet/transaction', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36379, 'portal', 'POST', '/delete', '/admin/portal/wallet/transaction', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36380, 'portal', 'GET', '/info', '/admin/portal/wallet/transaction', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36381, 'portal', 'POST', '/list', '/admin/portal/wallet/transaction', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36382, 'portal', 'POST', '/page', '/admin/portal/wallet/transaction', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36383, 'portal', 'POST', '/update', '/admin/portal/wallet/transaction', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36384, 'space', 'POST', '/add', '/admin/space/info', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36385, 'space', 'POST', '/delete', '/admin/space/info', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36386, 'space', 'GET', '/info', '/admin/space/info', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36387, 'space', 'POST', '/list', '/admin/space/info', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36388, 'space', 'POST', '/page', '/admin/space/info', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36389, 'space', 'POST', '/update', '/admin/space/info', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36390, 'space', 'POST', '/add', '/admin/space/type', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36391, 'space', 'POST', '/delete', '/admin/space/type', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36392, 'space', 'GET', '/info', '/admin/space/type', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36393, 'space', 'POST', '/list', '/admin/space/type', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36394, 'space', 'POST', '/page', '/admin/space/type', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36395, 'space', 'POST', '/update', '/admin/space/type', 'update', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36396, 'task', 'POST', '/add', '/admin/task/info', 'add', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36397, 'task', 'POST', '/delete', '/admin/task/info', 'delete', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36398, 'task', 'GET', '/info', '/admin/task/info', 'info', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36399, 'task', 'POST', '/list', '/admin/task/info', 'list', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36400, 'task', 'GET', '/log', '/admin/task/info', 'log', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36401, 'task', 'POST', '/once', '/admin/task/info', 'once', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36402, 'task', 'POST', '/page', '/admin/task/info', 'page', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36403, 'task', 'GET', '/start', '/admin/task/info', 'start', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36404, 'task', 'GET', '/stop', '/admin/task/info', 'stop', '', '');
-INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (36405, 'task', 'POST', '/update', '/admin/task/info', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38218, 'base', 'POST', '/logout', '/admin/base/comm', 'logout', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38219, 'base', 'GET', '/permmenu', '/admin/base/comm', 'permmenu', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38220, 'base', 'GET', '/person', '/admin/base/comm', 'person', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38221, 'base', 'POST', '/personUpdate', '/admin/base/comm', 'personUpdate', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38222, 'base', 'POST', '/upload', '/admin/base/comm', 'upload', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38223, 'base', 'GET', '/uploadMode', '/admin/base/comm', 'uploadMode', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38224, 'base', 'GET', '/captcha', '/admin/base/open', 'captcha', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38225, 'base', 'GET', '/eps', '/admin/base/open', 'eps', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38226, 'base', 'POST', '/login', '/admin/base/open', 'login', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38227, 'base', 'GET', '/refreshToken', '/admin/base/open', 'refreshToken', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38228, 'base', 'POST', '/add', '/admin/base/sys/department', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38229, 'base', 'POST', '/delete', '/admin/base/sys/department', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38230, 'base', 'GET', '/info', '/admin/base/sys/department', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38231, 'base', 'POST', '/list', '/admin/base/sys/department', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38232, 'base', 'GET', '/order', '/admin/base/sys/department', 'order', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38233, 'base', 'POST', '/page', '/admin/base/sys/department', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38234, 'base', 'POST', '/update', '/admin/base/sys/department', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38235, 'base', 'POST', '/add', '/admin/base/sys/log', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38236, 'base', 'POST', '/clear', '/admin/base/sys/log', 'clear', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38237, 'base', 'POST', '/delete', '/admin/base/sys/log', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38238, 'base', 'GET', '/getKeep', '/admin/base/sys/log', 'getKeep', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38239, 'base', 'GET', '/info', '/admin/base/sys/log', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38240, 'base', 'POST', '/list', '/admin/base/sys/log', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38241, 'base', 'POST', '/page', '/admin/base/sys/log', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38242, 'base', 'POST', '/setKeep', '/admin/base/sys/log', 'setKeep', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38243, 'base', 'POST', '/update', '/admin/base/sys/log', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38244, 'base', 'POST', '/add', '/admin/base/sys/menu', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38245, 'base', 'POST', '/delete', '/admin/base/sys/menu', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38246, 'base', 'GET', '/info', '/admin/base/sys/menu', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38247, 'base', 'POST', '/list', '/admin/base/sys/menu', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38248, 'base', 'POST', '/page', '/admin/base/sys/menu', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38249, 'base', 'POST', '/update', '/admin/base/sys/menu', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38250, 'base', 'POST', '/add', '/admin/base/sys/param', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38251, 'base', 'POST', '/delete', '/admin/base/sys/param', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38252, 'base', 'GET', '/html', '/admin/base/sys/param', 'html', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38253, 'base', 'GET', '/info', '/admin/base/sys/param', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38254, 'base', 'POST', '/list', '/admin/base/sys/param', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38255, 'base', 'POST', '/page', '/admin/base/sys/param', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38256, 'base', 'POST', '/update', '/admin/base/sys/param', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38257, 'base', 'POST', '/add', '/admin/base/sys/role', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38258, 'base', 'POST', '/delete', '/admin/base/sys/role', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38259, 'base', 'GET', '/info', '/admin/base/sys/role', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38260, 'base', 'POST', '/list', '/admin/base/sys/role', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38261, 'base', 'POST', '/page', '/admin/base/sys/role', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38262, 'base', 'POST', '/update', '/admin/base/sys/role', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38263, 'base', 'POST', '/add', '/admin/base/sys/user', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38264, 'base', 'POST', '/delete', '/admin/base/sys/user', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38265, 'base', 'GET', '/info', '/admin/base/sys/user', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38266, 'base', 'POST', '/list', '/admin/base/sys/user', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38267, 'base', 'GET', '/move', '/admin/base/sys/user', 'move', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38268, 'base', 'POST', '/page', '/admin/base/sys/user', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38269, 'base', 'POST', '/update', '/admin/base/sys/user', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38270, 'dict', 'POST', '/add', '/admin/dict/info', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38271, 'dict', 'POST', '/data', '/admin/dict/info', 'data', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38272, 'dict', 'POST', '/delete', '/admin/dict/info', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38273, 'dict', 'GET', '/info', '/admin/dict/info', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38274, 'dict', 'POST', '/list', '/admin/dict/info', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38275, 'dict', 'POST', '/page', '/admin/dict/info', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38276, 'dict', 'POST', '/update', '/admin/dict/info', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38277, 'dict', 'POST', '/add', '/admin/dict/type', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38278, 'dict', 'POST', '/delete', '/admin/dict/type', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38279, 'dict', 'GET', '/info', '/admin/dict/type', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38280, 'dict', 'POST', '/list', '/admin/dict/type', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38281, 'dict', 'POST', '/page', '/admin/dict/type', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38282, 'dict', 'POST', '/update', '/admin/dict/type', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38283, 'merchant', 'POST', '/add', '/admin/merchant/info', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38284, 'merchant', 'POST', '/delete', '/admin/merchant/info', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38285, 'merchant', 'GET', '/info', '/admin/merchant/info', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38286, 'merchant', 'POST', '/list', '/admin/merchant/info', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38287, 'merchant', 'POST', '/page', '/admin/merchant/info', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38288, 'merchant', 'POST', '/update', '/admin/merchant/info', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38289, 'merchant', 'POST', '/add', '/admin/merchant/payment/record', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38290, 'merchant', 'POST', '/delete', '/admin/merchant/payment/record', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38291, 'merchant', 'GET', '/info', '/admin/merchant/payment/record', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38292, 'merchant', 'POST', '/list', '/admin/merchant/payment/record', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38293, 'merchant', 'POST', '/page', '/admin/merchant/payment/record', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38294, 'merchant', 'POST', '/update', '/admin/merchant/payment/record', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38295, 'portal', 'POST', '/add', '/admin/portal/application', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38296, 'portal', 'POST', '/delete', '/admin/portal/application', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38297, 'portal', 'GET', '/info', '/admin/portal/application', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38298, 'portal', 'POST', '/list', '/admin/portal/application', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38299, 'portal', 'POST', '/page', '/admin/portal/application', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38300, 'portal', 'POST', '/update', '/admin/portal/application', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38301, 'portal', 'POST', '/add', '/admin/portal/order', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38302, 'portal', 'POST', '/delete', '/admin/portal/order', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38303, 'portal', 'POST', '/exportBill', '/admin/portal/order', 'exportBill', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38304, 'portal', 'GET', '/info', '/admin/portal/order', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38305, 'portal', 'POST', '/list', '/admin/portal/order', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38306, 'portal', 'POST', '/page', '/admin/portal/order', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38307, 'portal', 'POST', '/update', '/admin/portal/order', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38308, 'portal', 'POST', '/add', '/admin/portal/pay/method', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38309, 'portal', 'POST', '/delete', '/admin/portal/pay/method', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38310, 'portal', 'GET', '/info', '/admin/portal/pay/method', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38311, 'portal', 'POST', '/list', '/admin/portal/pay/method', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38312, 'portal', 'POST', '/page', '/admin/portal/pay/method', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38313, 'portal', 'POST', '/update', '/admin/portal/pay/method', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38314, 'portal', 'POST', '/add', '/admin/portal/product', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38315, 'portal', 'POST', '/delete', '/admin/portal/product', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38316, 'portal', 'GET', '/info', '/admin/portal/product', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38317, 'portal', 'POST', '/list', '/admin/portal/product', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38318, 'portal', 'POST', '/page', '/admin/portal/product', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38319, 'portal', 'POST', '/update', '/admin/portal/product', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38320, 'portal', 'POST', '/add', '/admin/portal/user', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38321, 'portal', 'POST', '/delete', '/admin/portal/user', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38322, 'portal', 'GET', '/info', '/admin/portal/user', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38323, 'portal', 'POST', '/list', '/admin/portal/user', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38324, 'portal', 'POST', '/page', '/admin/portal/user', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38325, 'portal', 'POST', '/update', '/admin/portal/user', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38326, 'portal', 'POST', '/add', '/admin/portal/userService', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38327, 'portal', 'POST', '/delete', '/admin/portal/userService', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38328, 'portal', 'GET', '/info', '/admin/portal/userService', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38329, 'portal', 'POST', '/list', '/admin/portal/userService', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38330, 'portal', 'POST', '/page', '/admin/portal/userService', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38331, 'portal', 'POST', '/update', '/admin/portal/userService', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38332, 'portal', 'POST', '/updateUserServiceStatus', '/admin/portal/userService', 'updateUserServiceStatus', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38333, 'portal', 'POST', '/add', '/admin/portal/voucher', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38334, 'portal', 'POST', '/delete', '/admin/portal/voucher', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38335, 'portal', 'GET', '/getBatchList', '/admin/portal/voucher', 'getBatchList', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38336, 'portal', 'GET', '/getVoucherByBatch', '/admin/portal/voucher', 'getVoucherByBatch', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38337, 'portal', 'GET', '/info', '/admin/portal/voucher', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38338, 'portal', 'POST', '/list', '/admin/portal/voucher', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38339, 'portal', 'POST', '/page', '/admin/portal/voucher', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38340, 'portal', 'POST', '/update', '/admin/portal/voucher', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38341, 'portal', 'POST', '/add', '/admin/portal/wallet/transaction', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38342, 'portal', 'POST', '/delete', '/admin/portal/wallet/transaction', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38343, 'portal', 'GET', '/info', '/admin/portal/wallet/transaction', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38344, 'portal', 'POST', '/list', '/admin/portal/wallet/transaction', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38345, 'portal', 'POST', '/page', '/admin/portal/wallet/transaction', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38346, 'portal', 'POST', '/update', '/admin/portal/wallet/transaction', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38347, 'space', 'POST', '/add', '/admin/space/info', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38348, 'space', 'POST', '/delete', '/admin/space/info', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38349, 'space', 'GET', '/info', '/admin/space/info', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38350, 'space', 'POST', '/list', '/admin/space/info', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38351, 'space', 'POST', '/page', '/admin/space/info', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38352, 'space', 'POST', '/update', '/admin/space/info', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38353, 'space', 'POST', '/add', '/admin/space/type', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38354, 'space', 'POST', '/delete', '/admin/space/type', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38355, 'space', 'GET', '/info', '/admin/space/type', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38356, 'space', 'POST', '/list', '/admin/space/type', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38357, 'space', 'POST', '/page', '/admin/space/type', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38358, 'space', 'POST', '/update', '/admin/space/type', 'update', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38359, 'task', 'POST', '/add', '/admin/task/info', 'add', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38360, 'task', 'POST', '/delete', '/admin/task/info', 'delete', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38361, 'task', 'GET', '/info', '/admin/task/info', 'info', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38362, 'task', 'POST', '/list', '/admin/task/info', 'list', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38363, 'task', 'GET', '/log', '/admin/task/info', 'log', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38364, 'task', 'POST', '/once', '/admin/task/info', 'once', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38365, 'task', 'POST', '/page', '/admin/task/info', 'page', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38366, 'task', 'GET', '/start', '/admin/task/info', 'start', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38367, 'task', 'GET', '/stop', '/admin/task/info', 'stop', '', '');
+INSERT INTO `base_eps_admin` (`id`, `module`, `method`, `path`, `prefix`, `summary`, `tag`, `dts`) VALUES (38368, 'task', 'POST', '/update', '/admin/task/info', 'update', '', '');
 COMMIT;
 
 -- ----------------------------
@@ -310,7 +310,7 @@ CREATE TABLE `base_sys_log` (
   KEY `IDX_51a2caeb5713efdfcb343a8772` (`userId`),
   KEY `IDX_938f886fb40e163db174b7f6c3` (`action`),
   KEY `IDX_24e18767659f8c7142580893f2` (`ip`)
-) ENGINE=InnoDB AUTO_INCREMENT=6045 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6268 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of base_sys_log
@@ -1036,11 +1036,13 @@ CREATE TABLE `merchant_payment_record` (
   `device` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '设备类型',
   `notify_url` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '通知地址',
   `return_url` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '返回地址',
-  `payment_status` bigint NOT NULL DEFAULT '0' COMMENT '支付状态：0未支付，1已支付，2已取消，3已退款，4已超时',
+  `payment_status` bigint NOT NULL DEFAULT '0' COMMENT '支付状态：0未支付，1已支付，2支付失败，3已退款，4已超时',
   `payment_time` datetime(3) DEFAULT NULL COMMENT '支付时间',
+  `notify_status` bigint NOT NULL DEFAULT '0' COMMENT '通知状态：0未通知，1已通知，2通知失败',
+  `notify_fail_reason` longtext COLLATE utf8mb4_unicode_ci COMMENT '通知失败原因',
   PRIMARY KEY (`id`),
   KEY `idx_merchant_payment_record_deleted_at` (`deleted_at`)
-) ENGINE=InnoDB AUTO_INCREMENT=19 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=49 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of merchant_payment_record
@@ -1099,7 +1101,7 @@ CREATE TABLE `portal_order` (
   `payment_time` datetime(3) DEFAULT NULL COMMENT '支付时间',
   PRIMARY KEY (`id`),
   KEY `idx_portal_order_deleted_at` (`deleted_at`)
-) ENGINE=InnoDB AUTO_INCREMENT=143 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=145 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of portal_order
@@ -1125,7 +1127,7 @@ CREATE TABLE `portal_order_ali` (
   `callback_data` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '支付宝回调数据',
   PRIMARY KEY (`id`),
   KEY `idx_portal_order_ali_deleted_at` (`deleted_at`)
-) ENGINE=InnoDB AUTO_INCREMENT=44 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=50 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of portal_order_ali
@@ -1151,7 +1153,7 @@ CREATE TABLE `portal_order_wechat` (
   `callback_data` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '微信回调数据',
   PRIMARY KEY (`id`),
   KEY `idx_portal_order_wechat_deleted_at` (`deleted_at`)
-) ENGINE=InnoDB AUTO_INCREMENT=45 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=70 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of portal_order_wechat
@@ -1179,9 +1181,6 @@ CREATE TABLE `portal_pay_method` (
 -- Records of portal_pay_method
 -- ----------------------------
 BEGIN;
-INSERT INTO `portal_pay_method` (`id`, `createTime`, `updateTime`, `deleted_at`, `method_name`, `method_code`, `method_status`) VALUES (4, '2025-11-07 11:37:02.000', '2025-11-07 11:37:02.000', NULL, '微信支付', 'wechatPay', 1);
-INSERT INTO `portal_pay_method` (`id`, `createTime`, `updateTime`, `deleted_at`, `method_name`, `method_code`, `method_status`) VALUES (5, '2025-11-07 11:37:47.000', '2025-11-07 11:37:47.000', NULL, '支付宝支付', 'alipay', 1);
-INSERT INTO `portal_pay_method` (`id`, `createTime`, `updateTime`, `deleted_at`, `method_name`, `method_code`, `method_status`) VALUES (6, '2025-11-07 11:39:43.769', '2025-11-07 11:39:43.769', NULL, '余额支付', 'balance', 1);
 COMMIT;
 
 -- ----------------------------
@@ -1231,10 +1230,10 @@ CREATE TABLE `portal_user` (
   `last_login_ip` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '最后登录IP',
   `login_count` bigint DEFAULT NULL COMMENT '登录次数',
   `salt` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '盐值',
-  `auth0_sub` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'auth0 sub',
+  `auth0_sub` longtext COLLATE utf8mb4_unicode_ci COMMENT 'auth0 sub',
   PRIMARY KEY (`id`),
   KEY `idx_portal_user_deleted_at` (`deleted_at`)
-) ENGINE=InnoDB AUTO_INCREMENT=19 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=20 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of portal_user
@@ -1341,7 +1340,7 @@ CREATE TABLE `portal_wallet_transaction` (
   `voucher_code` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '充值卡码',
   PRIMARY KEY (`id`),
   KEY `idx_portal_wallet_transaction_deleted_at` (`deleted_at`)
-) ENGINE=InnoDB AUTO_INCREMENT=36 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=37 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ----------------------------
 -- Records of portal_wallet_transaction
@@ -1424,7 +1423,7 @@ CREATE TABLE `task_info` (
 -- Records of task_info
 -- ----------------------------
 BEGIN;
-INSERT INTO `task_info` (`id`, `createTime`, `updateTime`, `deleted_at`, `jobId`, `repeatConf`, `name`, `cron`, `limit`, `every`, `remark`, `status`, `startDate`, `endDate`, `data`, `service`, `type`, `nextRunTime`, `taskType`) VALUES (1, '2022-10-19 17:15:03.000', '2025-11-07 11:29:56.242', NULL, NULL, NULL, '清理日志', '1 2 3 * * *', NULL, NULL, '每天03:02:01执行清理缓存任务', 1, NULL, NULL, NULL, 'BaseFuncClearLog(false)', 0, '2025-11-08 11:02:01.000', 0);
+INSERT INTO `task_info` (`id`, `createTime`, `updateTime`, `deleted_at`, `jobId`, `repeatConf`, `name`, `cron`, `limit`, `every`, `remark`, `status`, `startDate`, `endDate`, `data`, `service`, `type`, `nextRunTime`, `taskType`) VALUES (1, '2022-10-19 17:15:03.000', '2026-05-06 18:31:49.208', NULL, NULL, NULL, '清理日志', '1 2 3 * * *', NULL, NULL, '每天03:02:01执行清理缓存任务', 1, NULL, NULL, NULL, 'BaseFuncClearLog(false)', 0, '2026-05-07 11:02:01.000', 0);
 COMMIT;
 
 -- ----------------------------
